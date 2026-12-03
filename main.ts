@@ -6,7 +6,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The entry: the two members of this chat are the entrant and the judge —
-// one submits the entry, the other sentences it. The pun lands in the last word.
+// one submits the entry, the other sentences it. The pun lands in the last
+// word, and the line reads like a group chat title someone would actually
+// set, not a slogan: short, specific to this chat, no explanation needed.
 const ENTRY = "Me & the Judge: One Submits, One Sentences";
 
 // The gate allows 1–140 characters of UTF-8 text, a single line, not only
